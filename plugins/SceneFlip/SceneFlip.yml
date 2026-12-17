@@ -1,0 +1,6 @@
+name: SceneFlip
+description: Flip individual scenes horizontally and remember the setting.
+version: 0.1.0
+ui:
+  javascript:
+    - SceneFlip.js

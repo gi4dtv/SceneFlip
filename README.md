@@ -1,24 +1,34 @@
-# Template for creating Stash plugins source index
+# SceneFlip
 
-This template allows you to create a new repository with a few clicks with preconfigured GitHub action to publish your plugins source index. 
-_This assumes you already know how to create plugins for Stash. If you don't, first read [this](https://docs.stashapp.cc/in-app-manual/plugins/#creating-plugins)._
+A Stash UI plugin that lets you flip individual scenes horizontally without modifying the original video files.
 
-## How to use it?
+## Features
 
-1. Click **Use this template** > **Create a new repository**. 
-1. Choose a repository name and click **Create repository**.
-1. Open **Settings** and head to **Pages**.
-1. Under Build and deployment select the Source as GitHub Actions.
+- **Per-scene preferences:** Each scene remembers its own flip setting.
+- **Persistent settings:** Preferences are stored in Stash's plugin configuration.
+- **Cross-browser support:** Settings are shared across browsers accessing the same Stash server.
+- **Quick toggle:** Flip a scene between its normal and mirrored orientation.
+- **Auto-hiding button:** The control disappears after two seconds of inactivity and reappears when you move the mouse.
+- **Non-destructive:** Original video files are never modified.
 
-Now add your plugins to [plugins](/plugins) directory and they will be automatically published to the source index.
+## Installation
 
-Source index URL: [`https://<your-username>.github.io/<repository-name>/main/index.yml`](https://<your-username>.github.io/<repository-name>/main/index.yml)
+1. Install SceneFlip through your Stash plugin repository configuration.
+2. Enable the plugin in Stash.
+3. Open a scene in the Stash scene player.
+4. Use the **Flip: OFF / Flip: ON** button in the upper-right corner of the player.
 
-## Share your plugins
+## Usage
 
-- [Create a new topic](https://discourse.stashapp.cc/t/-/33) for your plugin on the community forum.
-- [Add your source index to the list](https://discourse.stashapp.cc/t/-/122) on the Stash community forum.
+- Click **Flip: OFF** to mirror the current scene.
+- Click **Flip: ON** to restore its normal orientation.
+- Each scene's preference is saved automatically.
+- Switching scenes restores the saved orientation for that scene.
+
+## Compatibility
+
+Developed and tested with Stash 0.32.1 in Firefox-based LibreWolf and Microsoft Edge.
 
 ## License
 
-The default license is set to [AGPL-3.0](/LICENCE). Before publishing any plugins you can change it.
+AGPL-3.0. See [LICENSE](LICENSE).

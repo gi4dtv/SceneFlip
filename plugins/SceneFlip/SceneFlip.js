@@ -1,4 +1,3 @@
-
 (function () {
   if (!window.PluginApi?.patch) {
     console.error("[SceneFlip] PluginApi.patch is unavailable.");
@@ -34,6 +33,7 @@
       pluginConfig = {...(r.data.configuration.plugins?.SceneFlip || {})};
       flippedScenes = {...(pluginConfig.flippedScenes || {})};
 
+      // Remove the temporary persistence test setting.
       delete pluginConfig.persistenceTest;
 
       configReady = true;
